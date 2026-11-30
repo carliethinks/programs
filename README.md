@@ -51,12 +51,13 @@ This repository is where I keep track of useful programs. I hope you find someth
 | --------------------------------------------------------- | -------------------------- |
 | [qBittorrent](https://github.com/qbittorrent/qBittorrent) | Torrent file downloader    |
 | [LocalSend](https://github.com/localsend/localsend)       | Local network file sharing |
+| [7-Zip](https://7-zip.org/) |  File archiver |
 # Game Management
 | Software                                                                              | Description                |
 | ------------------------------------------------------------------------------------- | -------------------------- |
 | [r2modman](https://github.com/ebkr/r2modmanPlus)                                      | Game mod manager           |
-| [DZSA Launcher](https://dayzsalauncher.com/)                                          | ZSA keyboard configuration |
 | [Fallout76 Quick Configuration](https://github.com/FelisDiligens/QuickConfiguration2) | Fallout 76 mod manager     |
+| [DZSA Launcher](https://dayzsalauncher.com/)                                          | Day-Z Server Launcher |
 # Knowledge Management
 | Software                         | Description              |
 | -------------------------------- | ------------------------ |
