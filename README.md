@@ -14,6 +14,7 @@ This repository is where I keep track of useful programs. I hope you find someth
 | ----------------------------------------------------------------------------------- | --------------------- |
 | [Angry IP Scanner](https://angryip.org/)                                            | Network device finder |
 | [Apollo](https://github.com/ClassicOldSong/Apollo)                                  | Game streaming server |
+| [Sunshine Stream](https://github.com/SunshineStream) | Game Stream Host for Moonlight |
 | [Moonlight Game Streaming Client](https://github.com/moonlight-stream/moonlight-qt) | Remote game streaming |
 | [LocalSend](https://github.com/localsend/localsend)                                 | Local file transfers  |
 # Communication and Messaging
