@@ -27,7 +27,7 @@ This repository is where I keep track of useful programs. I hope you find someth
 | ---------------------------------------------------------------- | -------------------------------------- |
 | [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html)              | Hardware information and diagnostics   |
 | [HWMonitor](https://www.cpuid.com/softwares/hwmonitor.html)      | Hardware monitoring        |
-| [CCT Windows Utility](https://github.com/ChrisTitusTech/winutil) | Windows configuration and optimization |
+| [WinUtil](https://github.com/ChrisTitusTech/winutil) | Windows configuration and optimization |
 | [Powertoys](https://github.com/microsoft/PowerToys)              | Windows productivity utilities         |
 | [WizTree](https://diskanalyzer.com/)                             | Disk space usage analyzer              |
 | [Revo Uninstaller](https://www.revouninstaller.com/)             | Complete software removal              |
