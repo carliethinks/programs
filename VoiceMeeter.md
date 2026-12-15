@@ -1,4 +1,4 @@
-# BANANA Advanced Mixer
+# Voicemeeter BANANA Advanced Mixer
 Voicemeeter Banana gives you more inputs, outputs, mix buses, and built-in recording/EQ features than the standard Voicemeeter mixer.
 So depending on how many physical inputs and outputs you need to support and depending on how many virtual inputs and outputs you need to support, you can choose the Voicemeeter installation that fits your requirements.  
 [User Manual](https://vb-audio.com/Voicemeeter/VoicemeeterBanana_UserManual.pdf) 
