@@ -7,14 +7,14 @@ So depending on how many physical inputs and outputs you need to support and dep
 1. Press <kbd>Win</kbd> + <kbd>R</kbd> on your keyboard to open the **Run** dialog.
 2. `mmsys.cpl` for sound control panel
 
-|Playback | Route|
-|--------------|----|
-| Voicemeeter Input| Default Device |
-| Voicemeeter AUX Input | Default Communications Device |
+##### Sound Playback Devices 
+![Default Playback Device](https://github.com/carliethinks/programs/blob/main/bin/PlaybackDefaultDevice.png)
 
-|Recording | Route|
-|--------------|----|
-| Voicemeeter Out B1 | Default Device |
+![Default Communication Device](https://github.com/carliethinks/programs/blob/main/bin/PlaybackCommunicationDevice.png)
+
+___
+##### Sound Recording Devices
+![Default Recording Device](https://github.com/carliethinks/programs/blob/main/bin/RecordingDefaultDevice.png))
 
 >[!tip]
 > For recording, you may also need to also add for your headphones hardware as Default Communication Device
