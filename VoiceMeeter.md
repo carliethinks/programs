@@ -49,3 +49,7 @@ B1, B2 = What other PROGRAMS RECEIVE.
 For example, your game audio could go to A1 so you hear it, while B1 sends it to Discord or OBS so other's can hear it. You could easily route desktop audio to discord by selecting B1 under your desktop virtual input.
 
 
+# Carlie's Showcase 
+
+![VoiceMeeterCarlie](https://github.com/carliethinks/misc/blob/main/showcase/VoiceMeeterCarlie.png)
+
